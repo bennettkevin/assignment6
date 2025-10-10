@@ -1,0 +1,27 @@
+body {
+    background-color: aliceblue;
+}
+
+.repo {
+    border: 2px solid black;
+    width: 300px;
+    max-width: 300px;
+    min-height: 300px;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5%;
+    flex-grow: 1;
+    background-color: darkgrey;
+}
+
+#repolist {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.icon, .repo-name {
+    width: 10%;
+    display: inline-block;
+}
